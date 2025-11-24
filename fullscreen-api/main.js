@@ -8,6 +8,9 @@ function startup() {
   document.addEventListener("keydown", (e) => {
     if (e.key === "Enter") {
       toggleFullScreen(video);
+    } else if (e.key === "F5" && e.ctrlKey == true) {
+      e.preventDefault();
+      toggleFullScreen(video);
     }
   });
 }
